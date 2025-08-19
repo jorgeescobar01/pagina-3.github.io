@@ -1,0 +1,175 @@
+/* ====== Estilos generales ====== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+    color: #bb362d;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #007bff;
+}
+
+/* ====== Header ====== */
+header {
+    background-color: #bb362d;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px 20px;
+}
+
+header .logo img {
+    max-height: 80px;
+    margin-bottom: 10px;
+}
+
+header h1 {
+    font-size: 2rem;
+    text-align: center;
+    margin: 0 0 10px 0;
+}
+
+header nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 25px;
+}
+
+header nav ul li a {
+    color: white;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+header nav ul li a:hover {
+    color: #ffd700;
+}
+
+/* ====== Sección principal ====== */
+.ssd-section, .formateo-section {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+.ssd-section h2, .formateo-section h2 {
+    text-align: center;
+    color: #bb362d;
+    margin-bottom: 20px;
+    font-size: 2rem;
+}
+
+.ssd-section p, .formateo-section p {
+    text-align: center;
+    font-size: 1.1rem;
+    margin-bottom: 40px;
+}
+
+/* ====== Cada paso como card ====== */
+.ssd-step, .formateo-step {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    background-color: #ffffff;
+    margin-bottom: 30px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.ssd-step:hover, .formateo-step:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.ssd-step img, .formateo-step img {
+    max-width: 300px;
+    width: 100%;
+    border-radius: 10px;
+    margin-right: 25px;
+    transition: transform 0.3s ease;
+}
+
+.ssd-step img:hover, .formateo-step img:hover {
+    transform: scale(1.05);
+}
+
+.step-text {
+    flex: 1;
+}
+
+.step-text h3 {
+    color: #007bff;
+    margin-top: 0;
+    font-size: 1.5rem;
+}
+
+.step-text p {
+    margin: 8px 0 0 0;
+    line-height: 1.6;
+    font-size: 1.05rem;
+}
+
+/* ====== Botón Volver al inicio ====== */
+.back-top {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.back-top a {
+    display: inline-block;
+    background-color: #bb362d;
+    color: white;
+    font-weight: bold;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-size: 1.1rem;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.back-top a:hover {
+    background-color: #007bff;
+    transform: translateY(-3px);
+}
+
+/* ====== Footer ====== */
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 25px 20px;
+}
+
+footer p {
+    margin: 6px 0;
+    font-size: 0.95rem;
+}
+
+/* ====== Responsive ====== */
+@media screen and (max-width: 768px) {
+    .ssd-step, .formateo-step {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .ssd-step img, .formateo-step img {
+        margin: 0 0 15px 0;
+    }
+
+    header nav ul {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
